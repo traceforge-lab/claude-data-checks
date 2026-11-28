@@ -9,6 +9,20 @@ Two Claude Code plugins and Python commands for reviewing data before it changes
 | ImportPreview | `import-preview` | New, changed, and unchanged CSV rows, missing or duplicate keys, and dates with ambiguous month/day order |
 | SheetContract | `sheet-contract` | Unique references, inclusive numeric bounds, and reconciliation of an XLSX total |
 
+## Project directory
+
+This repository is the combined distribution. Prefer the standalone repositories for new installations; the instructions below remain available for the combined package.
+
+```mermaid
+flowchart TD
+ A[Local data] --> B[CSV preview]
+ A --> C[XLSX contract checks]
+ B --> D[JSON findings for review]
+ C --> D
+```
+
+The documented examples contain three blocked CSV rows and three spreadsheet findings, respectively. These are fixture expectations, not independently measured performance results. See the standalone plugin repositories for their comparison scenarios.
+
 ## Install
 
 Use Python 3.10 or newer. Install the commands into a virtual environment and keep that environment active when starting Claude Code. You can also use `pipx install .` for a persistent command on your PATH.
