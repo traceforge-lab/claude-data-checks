@@ -1,0 +1,8 @@
+{
+  "sheet": "Inventory",
+  "rules": [
+    {"type": "unique", "range": "A2:A4"},
+    {"type": "between", "range": "B2:B4", "min": 0, "max": 100},
+    {"type": "sum_equals", "range": "B2:B4", "total": "B5"}
+  ]
+}

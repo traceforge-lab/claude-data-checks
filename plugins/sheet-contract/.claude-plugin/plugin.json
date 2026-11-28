@@ -1,0 +1,7 @@
+{
+  "name": "sheet-contract",
+  "version": "0.1.0",
+  "description": "Check XLSX data against a versioned contract and report failures with cell addresses.",
+  "author": {"name": "TraceForge Lab"},
+  "license": "MIT"
+}

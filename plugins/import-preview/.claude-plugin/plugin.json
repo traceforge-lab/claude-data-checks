@@ -1,0 +1,7 @@
+{
+  "name": "import-preview",
+  "version": "0.1.0",
+  "description": "Preview inserts, updates, duplicate keys, and ambiguous dates before importing a CSV.",
+  "author": {"name": "TraceForge Lab"},
+  "license": "MIT"
+}

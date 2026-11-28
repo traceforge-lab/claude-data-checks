@@ -1,0 +1,9 @@
+{
+  "name": "claude-data-checks",
+  "owner": {"name": "TraceForge Lab"},
+  "description": "Local CSV import reviews and XLSX contract checks.",
+  "plugins": [
+    {"name": "import-preview", "source": "./plugins/import-preview"},
+    {"name": "sheet-contract", "source": "./plugins/sheet-contract"}
+  ]
+}
