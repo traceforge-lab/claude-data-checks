@@ -1,5 +1,7 @@
 # Claude Data Checks
 
+The plugins now have independent repositories. Use [ImportPreview](https://github.com/traceforge-lab/import-preview) and [SheetContract](https://github.com/traceforge-lab/sheet-contract) for new installations.
+
 Two Claude Code plugins and Python commands for reviewing data before it changes. Both tools read local files and write a JSON report to stdout. They work in Claude Code or directly from the terminal.
 
 | Plugin | Command | What it checks |
