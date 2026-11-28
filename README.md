@@ -1,4 +1,16 @@
-# Claude Data Checks
+<!-- traceforge:header:start -->
+<p align="center"><img src=".github/assets/banner.svg" alt="Claude Data Checks: Combined distribution of ImportPreview and SheetContract. New installations should use the standalone repositories." width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/traceforge-lab/claude-data-checks/actions/workflows/ci.yml"><img src="https://github.com/traceforge-lab/claude-data-checks/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+">
+  <a href="#install"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?logo=claude&logoColor=white" alt="Claude Code plugin"></a>
+  <img src="https://img.shields.io/badge/status-legacy-FBB315" alt="Status: legacy">
+</p>
+
+<p align="center"><a href="#project-directory">Project directory</a> · <a href="#install">Install</a> · <a href="#try-importpreview">Try ImportPreview</a> · <a href="#try-sheetcontract">Try SheetContract</a> · <a href="#support">Support</a></p>
+<!-- traceforge:header:end -->
 
 The plugins now have independent repositories. Use [ImportPreview](https://github.com/traceforge-lab/import-preview) and [SheetContract](https://github.com/traceforge-lab/sheet-contract) for new installations.
 
@@ -78,4 +90,46 @@ Both commands return 0 for a clean result, 1 for findings, and 2 for input or co
 
 Open an issue with a minimal, synthetic example if you encounter a format or rule the tools should handle. For a pull request, include a regression test and run `python -m unittest discover -s tests -v`. Use `claude plugin validate .` to verify the marketplace metadata.
 
-MIT licensed.
+<!-- traceforge:footer:start -->
+
+## Project layout
+
+| Path | Contents |
+| --- | --- |
+| [`.claude-plugin/`](.claude-plugin) | Claude Code marketplace manifest |
+| [`.github/`](.github) | CI workflows, issue and pull request templates |
+| [`examples/`](examples) | Runnable examples and fixtures used in this README |
+| [`plugins/import-preview/`](plugins/import-preview) | Claude Code plugin: manifest, skills, and its README |
+| [`plugins/sheet-contract/`](plugins/sheet-contract) | Claude Code plugin: manifest, skills, and its README |
+| [`tests/`](tests) | Test suite |
+| [`traceforge_data_checks/`](traceforge_data_checks) | Python package with both commands |
+| [`pyproject.toml`](pyproject.toml) | Python package metadata |
+
+## Support
+
+Questions, bugs and ideas are welcome in English or Portuguese.
+
+- 🐞 [Report a bug or request a feature](https://github.com/traceforge-lab/claude-data-checks/issues/new/choose)
+- 🤝 [Contributing guide](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md)
+- 🔒 [Security policy](SECURITY.md). Report vulnerabilities privately; never in a public issue.
+
+## More from TraceForge Lab
+
+| Project | What it does |
+| --- | --- |
+| [**ImportPreview**](https://github.com/traceforge-lab/import-preview) | Previews inserts, updates, duplicate keys and ambiguous dates before you import a CSV. |
+| [**SheetContract**](https://github.com/traceforge-lab/sheet-contract) | Checks XLSX data against a versioned contract and reports every failure with its cell address. |
+| [**UpgradeReplay**](https://github.com/traceforge-lab/upgrade-replay) | Replays an upgrade on data created by the previous version and compares the business results. |
+| [**ProofGate**](https://github.com/traceforge-lab/proof-gate) | Stops Claude Code from claiming tests pass or a bug is fixed unless a check ran after the last edit and succeeded. |
+| [**VerifyStamp**](https://github.com/traceforge-lab/verify-stamp) | Shows which verification results still apply to the code in your Git worktree, and marks the rest stale. |
+
+→ [All TraceForge Lab projects](https://github.com/traceforge-lab)
+
+## License
+
+Released under the [MIT](LICENSE) license.
+
+---
+
+<p align="center"><sub>Maintained by <a href="https://github.com/traceforge-lab">TraceForge Lab</a> · Claude Data Checks</sub></p>
+<!-- traceforge:footer:end -->
